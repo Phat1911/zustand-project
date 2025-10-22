@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.box > input, .box > textarea {
+    width: 400px;
+    padding: 10px 10px; 
+    margin-top: 20px;
+}
